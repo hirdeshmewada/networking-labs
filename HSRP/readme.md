@@ -20,7 +20,7 @@ The objective is to provide a redundant default gateway for LAN users while auto
 
 # Topology
 
-![HSRP Topology](HSRP-Topology.png)
+![HSRP Topology](https://github.com/hirdeshmewada/networking-labs/blob/main/HSRP/HSRPlab)
 
 
 ## Network Design
