@@ -24,6 +24,17 @@ This repository contains a series of progressively advanced labs that demonstrat
 - Simulate enterprise routing policies.
 
 ---
+# BGP Path Attributes Lab
+
+## Topology Diagram
+
+![BGP Topology](./bgp.png)
+
+
+## Lab Screenshot
+
+![GNS3 BGP Configuration](./Screenshot%202026-12-29%20170906.png)
+
 
 ## 🖥️ Lab Topology
 
