@@ -20,7 +20,7 @@ The objective is to provide a redundant default gateway for LAN users while auto
 
 # Topology
 
-![HSRP Topology](https://github.com/hirdeshmewada/networking-labs/blob/main/HSRP/HSRPlab)
+![HSRP Topology](./HSRP-topology.png)
 
 
 ## Network Design
@@ -416,12 +416,10 @@ show ip route
 # Lab Files
 
 ```
-HSRP.gns3       → GNS3 topology file
-
-HSRP-Topology.png → Network diagram
-
-README.md       → Documentation
-
+HSRP.gns3          → GNS3 topology project
+HSRP-topology.png  → Network topology screenshot
+HSRP-lab.png       → Lab screenshot
+readme.md          → Documentation
 ```
 
 

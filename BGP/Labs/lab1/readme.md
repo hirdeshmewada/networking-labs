@@ -23,9 +23,6 @@ This repository contains a series of progressively advanced labs that demonstrat
 - Verify routing changes using Cisco IOS commands.
 - Simulate enterprise routing policies.
 
----
-# BGP Path Attributes Lab
-
 ## Topology Diagram
 
 ![BGP Topology](./bgp.png)
@@ -227,29 +224,15 @@ show running-config | section bgp
 # 📂 Repository Structure
 
 ```
-BGP-Attributes-Lab/
-│
-├── configs/
-│   ├── R1.cfg
-│   ├── R2.cfg
-│   ├── R3.cfg
-│   └── R4.cfg
-│
-├── diagrams/
-│   ├── topology.png
-│   └── bgp-best-path.png
-│
-├── labs/
-│   ├── 01-BGP-Neighbors.md
-│   ├── 02-Weight.md
-│   ├── 03-Local-Preference.md
-│   ├── 04-AS-Path.md
-│   ├── 05-Origin.md
-│   ├── 06-MED.md
-│   ├── 07-Communities.md
-│   └── 08-Route-Maps.md
-│
-└── README.md
+lab1/
+├── bgp-attribute.gns3
+├── bgp.png
+├── Screenshot 2026-12-29 170906.png
+├── readme.md
+└── project-files/
+    └── dynamips/
+        └── */configs/
+            └── i*_startup-config.cfg
 ```
 
 ---

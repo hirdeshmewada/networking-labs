@@ -24,3 +24,8 @@ Each lab contains:
 - Screenshots
 - Troubleshooting notes
 - Lessons learned
+
+## Labs
+
+- [HSRP + eBGP + IP SLA](./HSRP/readme.md)
+- [BGP Path Attributes - Lab 1](./BGP/Labs/lab1/readme.md)
